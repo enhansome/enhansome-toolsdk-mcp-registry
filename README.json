@@ -21,7 +21,7 @@
                 "open_issues": 4,
                 "owner": "JanDeDobbeleer",
                 "repo": "oh-my-posh",
-                "stars": 23801,
+                "stars": 23803,
                 "topics": [
                   "bash",
                   "cmd",
@@ -60,7 +60,7 @@
                 "open_issues": 9,
                 "owner": "exa-labs",
                 "repo": "exa-mcp-server",
-                "stars": 5275,
+                "stars": 5279,
                 "topics": [
                   "code-search",
                   "codesearch",
@@ -87,10 +87,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-22T15:21:16Z",
-                "open_issues": 61,
+                "open_issues": 63,
                 "owner": "cloudflare",
                 "repo": "mcp-server-cloudflare",
-                "stars": 4500,
+                "stars": 4505,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -140,7 +140,7 @@
                 "open_issues": 34,
                 "owner": "MicrosoftDocs",
                 "repo": "mcp",
-                "stars": 2017,
+                "stars": 2019,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -170,7 +170,7 @@
                 "id": 1025052801,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T23:28:56Z",
+                "last_commit": "2026-11-29T09:30:09Z",
                 "open_issues": 27,
                 "owner": "timescale",
                 "repo": "pg-aiguide",
@@ -208,7 +208,7 @@
                 "id": 911664220,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-20T00:53:41Z",
+                "last_commit": "2026-11-29T10:39:27Z",
                 "open_issues": 27,
                 "owner": "delorenj",
                 "repo": "mcp-server-trello",
@@ -516,8 +516,8 @@
                 "id": 914634316,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-23T08:53:50Z",
-                "open_issues": 41,
+                "last_commit": "2026-11-29T07:49:41Z",
+                "open_issues": 50,
                 "owner": "promplate",
                 "repo": "hmr",
                 "stars": 60,
@@ -653,7 +653,7 @@
                 "open_issues": 1,
                 "owner": "kirbah",
                 "repo": "mcp-youtube",
-                "stars": 35,
+                "stars": 36,
                 "topics": [
                   "mcp",
                   "mcp-server",
@@ -1105,7 +1105,7 @@
                 "open_issues": 305,
                 "owner": "Klavis-AI",
                 "repo": "klavis",
-                "stars": 5822,
+                "stars": 5821,
                 "topics": [
                   "agents",
                   "ai",
@@ -1142,7 +1142,7 @@
                 "open_issues": 15,
                 "owner": "ChiR24",
                 "repo": "Unreal_mcp",
-                "stars": 1066,
+                "stars": 1069,
                 "topics": [
                   "mcp",
                   "mcp-server",
@@ -1164,11 +1164,11 @@
                 "id": 996813130,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T10:41:58Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-29T15:24:52Z",
+                "open_issues": 13,
                 "owner": "bgauryy",
                 "repo": "octocode",
-                "stars": 968,
+                "stars": 969,
                 "topics": [
                   "agent",
                   "ai",
@@ -1253,7 +1253,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-13T05:32:04Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "shinpr",
                 "repo": "mcp-local-rag",
                 "stars": 439,
@@ -1318,10 +1318,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-15T20:19:21Z",
-                "open_issues": 24,
+                "open_issues": 26,
                 "owner": "aplaceforallmystuff",
                 "repo": "mcp-arr",
-                "stars": 254,
+                "stars": 256,
                 "topics": [
                   "claude",
                   "home-automation",
@@ -1351,7 +1351,7 @@
                 "open_issues": 10,
                 "owner": "comet-ml",
                 "repo": "opik-mcp",
-                "stars": 226,
+                "stars": 227,
                 "topics": [
                   "claude-code",
                   "generative-ai",
@@ -1415,11 +1415,11 @@
                 "id": 1051503157,
                 "language": "TypeScript",
                 "license": "ISC",
-                "last_commit": "2026-11-28T06:17:34Z",
+                "last_commit": "2026-11-29T09:03:06Z",
                 "open_issues": 3,
                 "owner": "jjlabsio",
                 "repo": "korea-stock-mcp",
-                "stars": 186,
+                "stars": 189,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -1461,7 +1461,7 @@
                 "open_issues": 16,
                 "owner": "hostinger",
                 "repo": "api-mcp-server",
-                "stars": 175,
+                "stars": 176,
                 "topics": [
                   "ai",
                   "api",
@@ -1579,11 +1579,11 @@
                 "id": 1064278421,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-24T22:01:45Z",
+                "last_commit": "2026-11-29T18:24:02Z",
                 "open_issues": 2,
                 "owner": "fliptheweb",
                 "repo": "yazio-mcp",
-                "stars": 77,
+                "stars": 78,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -1755,7 +1755,7 @@
                 "open_issues": 0,
                 "owner": "isakskogstad",
                 "repo": "Riksdag-Regering-MCP",
-                "stars": 32,
+                "stars": 31,
                 "topics": [
                   "api",
                   "government",
@@ -2120,6 +2120,27 @@
             },
             {
               "node_type": "item",
+              "title": "✅ mcp-zebrunner",
+              "description": "Unified Zebrunner MCP server for TCM test cases, suites, coverage analysis, launchers, etc. (6 tools) (node)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "MCP server for Zebrunner",
+                "homepage": null,
+                "id": 1067853426,
+                "language": "TypeScript",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-11T19:51:00Z",
+                "open_issues": 0,
+                "owner": "maksimsarychau",
+                "repo": "mcp-zebrunner",
+                "stars": 6,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:10:25.977Z"
+            },
+            {
+              "node_type": "item",
               "title": "✅ selenium-webdriver-mcp",
               "description": "Selenium Tools for MCP (56 tools) (node)",
               "children": [],
@@ -2250,27 +2271,6 @@
             },
             {
               "node_type": "item",
-              "title": "✅ mcp-zebrunner",
-              "description": "Unified Zebrunner MCP server for TCM test cases, suites, coverage analysis, launchers, etc. (6 tools) (node)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "MCP server for Zebrunner",
-                "homepage": null,
-                "id": 1067853426,
-                "language": "TypeScript",
-                "license": "AGPL-3.0",
-                "last_commit": "2026-11-11T19:51:00Z",
-                "open_issues": 0,
-                "owner": "maksimsarychau",
-                "repo": "mcp-zebrunner",
-                "stars": 5,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:10:25.977Z"
-            },
-            {
-              "node_type": "item",
               "title": "✅ mixpanel-mcp-server",
               "description": "A Model Context Protocol (MCP) server for integrating Mixpanel analytics into AI workflows. This server allows AI assistants like Claude to track events, page views, user signups, and update user profiles in Mixpanel. (4 tools) (node)",
               "children": [],
@@ -2391,7 +2391,7 @@
                 "open_issues": 2,
                 "owner": "creis-ai",
                 "repo": "mcp-property-valuation-server",
-                "stars": 3,
+                "stars": 4,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -2753,12 +2753,12 @@
                 "homepage": "https://www.mcp-for-blender.com/",
                 "id": 944414751,
                 "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-11-28T14:08:17Z",
+                "license": "GPL-3.0",
+                "last_commit": "2026-11-29T10:00:39Z",
                 "open_issues": 61,
                 "owner": "ahujasid",
                 "repo": "mcp-for-blender",
-                "stars": 36131,
+                "stars": 36276,
                 "topics": [
                   "3d-modeling",
                   "ai",
@@ -2788,10 +2788,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-28T11:22:47Z",
-                "open_issues": 44,
+                "open_issues": 45,
                 "owner": "ahujasid",
                 "repo": "ableton-mcp",
-                "stars": 3464,
+                "stars": 3472,
                 "topics": [
                   "ableton",
                   "ai",
@@ -2957,7 +2957,7 @@
                 "open_issues": 0,
                 "owner": "recraft-ai",
                 "repo": "mcp-recraft-server",
-                "stars": 60,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -3121,7 +3121,7 @@
                 "open_issues": 2,
                 "owner": "xiaolaa2",
                 "repo": "midi-file-mcp",
-                "stars": 11,
+                "stars": 12,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -3209,10 +3209,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 32,
+                "open_issues": 31,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92313,
+                "stars": 92348,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -3230,10 +3230,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T22:43:57Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "microsoft",
                 "repo": "playwright-mcp",
-                "stars": 40244,
+                "stars": 40293,
                 "topics": [
                   "mcp",
                   "playwright"
@@ -3257,7 +3257,7 @@
                 "open_issues": 194,
                 "owner": "firecrawl",
                 "repo": "firecrawl-mcp-server",
-                "stars": 7942,
+                "stars": 7949,
                 "topics": [
                   "batch-processing",
                   "claude",
@@ -3294,7 +3294,7 @@
                 "open_issues": 9,
                 "owner": "AgentDeskAI",
                 "repo": "browser-tools-mcp",
-                "stars": 7344,
+                "stars": 7345,
                 "topics": [
                   "ai",
                   "anthropic",
@@ -3342,7 +3342,7 @@
                 "open_issues": 9,
                 "owner": "exa-labs",
                 "repo": "exa-mcp-server",
-                "stars": 5275,
+                "stars": 5279,
                 "topics": [
                   "code-search",
                   "codesearch",
@@ -3369,10 +3369,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-05T05:53:24Z",
-                "open_issues": 7,
+                "open_issues": 9,
                 "owner": "jae-jae",
                 "repo": "fetcher-mcp",
-                "stars": 1087,
+                "stars": 1088,
                 "topics": [
                   "ai",
                   "mcp",
@@ -3748,7 +3748,7 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-05T17:04:32Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "qabyai",
                 "repo": "playwright-mcp",
                 "stars": 32,
@@ -4119,10 +4119,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T18:57:41Z",
-                "open_issues": 316,
+                "open_issues": 313,
                 "owner": "awslabs",
                 "repo": "mcp",
-                "stars": 9963,
+                "stars": 9972,
                 "topics": [
                   "aws",
                   "mcp",
@@ -4175,11 +4175,11 @@
                 "id": 988892963,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:44:56Z",
-                "open_issues": 4,
+                "last_commit": "2026-11-29T10:50:08Z",
+                "open_issues": 5,
                 "owner": "TencentCloudBase",
                 "repo": "CloudBase-AI-Toolkit",
-                "stars": 1169,
+                "stars": 1170,
                 "topics": [
                   "agent-skills",
                   "ai",
@@ -4250,7 +4250,7 @@
                 "open_issues": 9,
                 "owner": "TencentEdgeOne",
                 "repo": "edgeone-makers-mcp",
-                "stars": 440,
+                "stars": 439,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -4651,10 +4651,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-15T03:06:12Z",
-                "open_issues": 29,
+                "open_issues": 30,
                 "owner": "jamubc",
                 "repo": "gemini-mcp-tool",
-                "stars": 2312,
+                "stars": 2313,
                 "topics": [
                   "ai",
                   "claude",
@@ -5119,7 +5119,7 @@
                 "open_issues": 7,
                 "owner": "ferrislucas",
                 "repo": "iterm-mcp",
-                "stars": 574,
+                "stars": 575,
                 "topics": [
                   "ai",
                   "claude",
@@ -5173,7 +5173,7 @@
                 "open_issues": 0,
                 "owner": "simon-ami",
                 "repo": "win-cli-mcp-server",
-                "stars": 265,
+                "stars": 264,
                 "topics": [
                   "claude",
                   "claude-ai",
@@ -5323,7 +5323,7 @@
                 "open_issues": 6,
                 "owner": "hdresearch",
                 "repo": "mcp-shell",
-                "stars": 41,
+                "stars": 42,
                 "topics": [
                   "claude",
                   "function-calling",
@@ -5650,7 +5650,7 @@
                 "open_issues": 14,
                 "owner": "resend",
                 "repo": "resend-mcp",
-                "stars": 589,
+                "stars": 588,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -5924,7 +5924,7 @@
                 "id": 1122513274,
                 "language": "Dockerfile",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T16:30:31Z",
+                "last_commit": "2026-11-29T12:49:27Z",
                 "open_issues": 0,
                 "owner": "taazkareem",
                 "repo": "clickup-mcp-server",
@@ -6488,10 +6488,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-28T05:33:50Z",
-                "open_issues": 97,
+                "open_issues": 96,
                 "owner": "crystaldba",
                 "repo": "postgres-mcp",
-                "stars": 3503,
+                "stars": 3505,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -6512,7 +6512,7 @@
                 "open_issues": 30,
                 "owner": "mongodb-js",
                 "repo": "mongodb-mcp-server",
-                "stars": 1165,
+                "stars": 1167,
                 "topics": [
                   "mcp",
                   "mcp-server",
@@ -6536,7 +6536,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-09-17T20:20:13Z",
-                "open_issues": 46,
+                "open_issues": 47,
                 "owner": "chroma-core",
                 "repo": "chroma-mcp",
                 "stars": 604,
@@ -7293,11 +7293,11 @@
                 "id": 945551361,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-19T03:33:58Z",
-                "open_issues": 24,
+                "last_commit": "2026-11-29T03:34:08Z",
+                "open_issues": 23,
                 "owner": "getsentry",
                 "repo": "MobileBuildMCP",
-                "stars": 6611,
+                "stars": 6610,
                 "topics": [
                   "mcp",
                   "mcp-server",
@@ -7322,11 +7322,11 @@
                 "id": 723307046,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-16T14:12:30Z",
-                "open_issues": 50,
+                "last_commit": "2026-11-29T15:53:59Z",
+                "open_issues": 49,
                 "owner": "neka-nat",
                 "repo": "freecad-mcp",
-                "stars": 3512,
+                "stars": 3528,
                 "topics": [
                   "claude",
                   "freecad",
@@ -7351,7 +7351,7 @@
                 "open_issues": 7,
                 "owner": "Jpisnice",
                 "repo": "shadcn-ui-mcp-server",
-                "stars": 3113,
+                "stars": 3115,
                 "topics": [
                   "ai",
                   "expo",
@@ -7392,7 +7392,7 @@
                 "open_issues": 25,
                 "owner": "joshuayoes",
                 "repo": "ios-simulator-mcp",
-                "stars": 2236,
+                "stars": 2237,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -7655,7 +7655,7 @@
                 "open_issues": 19,
                 "owner": "CircleCI-Public",
                 "repo": "mcp-server-circleci",
-                "stars": 93,
+                "stars": 94,
                 "topics": [
                   "mcp-server",
                   "modelcontextprotocol"
@@ -7838,7 +7838,7 @@
                 "id": 962614077,
                 "language": "JavaScript",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-22T11:52:54Z",
+                "last_commit": "2026-11-29T11:52:55Z",
                 "open_issues": 1,
                 "owner": "priyankark",
                 "repo": "a11y-mcp",
@@ -8705,11 +8705,11 @@
                 "id": 564072810,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T12:09:13Z",
-                "open_issues": 1313,
+                "last_commit": "2026-11-29T12:09:13Z",
+                "open_issues": 1317,
                 "owner": "Arize-ai",
                 "repo": "phoenix",
-                "stars": 12467,
+                "stars": 12480,
                 "topics": [
                   "agents",
                   "ai-monitoring",
@@ -8744,7 +8744,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-08-27T01:50:14Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "antvis",
                 "repo": "mcp-server-chart",
                 "stars": 4423,
@@ -8932,7 +8932,7 @@
                 "open_issues": 65,
                 "owner": "mobile-next",
                 "repo": "mobile-mcp",
-                "stars": 10963,
+                "stars": 10978,
                 "topics": [
                   "agent",
                   "android",
@@ -9647,7 +9647,7 @@
                 "open_issues": 116,
                 "owner": "XeroAPI",
                 "repo": "xero-mcp-server",
-                "stars": 397,
+                "stars": 398,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -9689,7 +9689,7 @@
                 "open_issues": 7,
                 "owner": "zwldarren",
                 "repo": "akshare-one-mcp",
-                "stars": 247,
+                "stars": 248,
                 "topics": [
                   "akshare",
                   "mcp",
@@ -9711,8 +9711,8 @@
                 "id": 957440248,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-22T14:43:59Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-29T14:13:00Z",
+                "open_issues": 2,
                 "owner": "narumiruna",
                 "repo": "yfinance-mcp",
                 "stars": 213,
@@ -10178,7 +10178,7 @@
                 "id": 950380608,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T02:23:17Z",
+                "last_commit": "2026-11-29T02:23:04Z",
                 "open_issues": 4,
                 "owner": "john-zhang-dev",
                 "repo": "xero-mcp",
@@ -10893,10 +10893,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 32,
+                "open_issues": 31,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92313,
+                "stars": 92348,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -10914,10 +10914,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T18:57:41Z",
-                "open_issues": 316,
+                "open_issues": 313,
                 "owner": "awslabs",
                 "repo": "mcp",
-                "stars": 9963,
+                "stars": 9972,
                 "topics": [
                   "aws",
                   "mcp",
@@ -10994,7 +10994,7 @@
                 "open_issues": 2,
                 "owner": "lostintangent",
                 "repo": "gistpad-mcp",
-                "stars": 206,
+                "stars": 207,
                 "topics": [
                   "gists",
                   "mcp",
@@ -11018,10 +11018,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T17:41:43Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "awkoy",
                 "repo": "notion-mcp-server",
-                "stars": 184,
+                "stars": 185,
                 "topics": [
                   "ai-agents",
                   "anthropic",
@@ -12083,7 +12083,7 @@
                 "open_issues": 2,
                 "owner": "AgentOps-AI",
                 "repo": "agentops-mcp",
-                "stars": 14,
+                "stars": 15,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -12213,10 +12213,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 32,
+                "open_issues": 31,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92313,
+                "stars": 92348,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -12233,11 +12233,11 @@
                 "id": 955620917,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T07:44:45Z",
-                "open_issues": 57,
+                "last_commit": "2026-11-28T20:11:19Z",
+                "open_issues": 55,
                 "owner": "upstash",
                 "repo": "context7",
-                "stars": 65580,
+                "stars": 65633,
                 "topics": [
                   "llm",
                   "mcp",
@@ -12289,7 +12289,7 @@
                 "open_issues": 9,
                 "owner": "blazickjp",
                 "repo": "arxiv-mcp-server",
-                "stars": 3306,
+                "stars": 3312,
                 "topics": [
                   "ai",
                   "arxiv",
@@ -12321,7 +12321,7 @@
                 "open_issues": 62,
                 "owner": "tavily-ai",
                 "repo": "tavily-mcp",
-                "stars": 2504,
+                "stars": 2506,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -12342,7 +12342,7 @@
                 "open_issues": 62,
                 "owner": "tavily-ai",
                 "repo": "tavily-mcp",
-                "stars": 2504,
+                "stars": 2506,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -12363,7 +12363,7 @@
                 "open_issues": 44,
                 "owner": "brave",
                 "repo": "brave-search-mcp-server",
-                "stars": 1602,
+                "stars": 1603,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -12431,7 +12431,7 @@
                 "open_issues": 14,
                 "owner": "kimtaeyoon83",
                 "repo": "mcp-server-youtube-transcript",
-                "stars": 607,
+                "stars": 608,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -12530,7 +12530,7 @@
                 "id": 945121885,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T06:40:04Z",
+                "last_commit": "2026-11-29T17:32:18Z",
                 "open_issues": 8,
                 "owner": "spences10",
                 "repo": "mcp-omnisearch",
@@ -12757,7 +12757,7 @@
                 "open_issues": 6,
                 "owner": "tinyfish-io",
                 "repo": "agentql-mcp",
-                "stars": 184,
+                "stars": 185,
                 "topics": [
                   "agent",
                   "agentql",
@@ -12796,7 +12796,7 @@
                 "open_issues": 0,
                 "owner": "superagents-lab",
                 "repo": "search1api-mcp",
-                "stars": 176,
+                "stars": 177,
                 "topics": [
                   "mcp",
                   "model-context-protocol",
@@ -12825,7 +12825,7 @@
                 "open_issues": 5,
                 "owner": "cyanheads",
                 "repo": "pubmed-mcp-server",
-                "stars": 171,
+                "stars": 172,
                 "topics": [
                   "ai-agents",
                   "ai-tools",
@@ -12968,7 +12968,7 @@
                 "id": 959431007,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T18:08:51Z",
+                "last_commit": "2026-11-28T23:12:46Z",
                 "open_issues": 0,
                 "owner": "mikechao",
                 "repo": "brave-search-mcp",
@@ -13359,6 +13359,38 @@
             },
             {
               "node_type": "item",
+              "title": "✅ @sinco-lab/mcp-youtube-transcript",
+              "description": "Extracts and formats YouTube video transcripts with language selection, paragraph formatting, and metadata enrichment for content analysis and research workflows. (1 tools) (node)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "TypeScript MCP server for retrieving YouTube transcripts in Claude Desktop, Cursor, Cline, Codex, and other MCP clients",
+                "homepage": "https://www.npmjs.com/package/@sinco-lab/mcp-youtube-transcript",
+                "id": 953884242,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-05-20T08:21:44Z",
+                "open_issues": 1,
+                "owner": "sinco-lab",
+                "repo": "mcp-youtube-transcript",
+                "stars": 40,
+                "topics": [
+                  "captions",
+                  "claude",
+                  "cline",
+                  "cursor",
+                  "mcp",
+                  "mcp-server",
+                  "transcript",
+                  "typescript",
+                  "youtube",
+                  "youtube-transcript"
+                ]
+              },
+              "first_seen": "2026-08-28T21:10:25.977Z"
+            },
+            {
+              "node_type": "item",
               "title": "✅ mcp-search-linkup",
               "description": "Integrates with Linkup Technologies' API to enable web searches for information gathering, fact-checking, and research tasks. (1 tools) (python)",
               "children": [],
@@ -13400,38 +13432,6 @@
                 "repo": "mcp-server-searxng",
                 "stars": 39,
                 "topics": []
-              },
-              "first_seen": "2026-08-28T21:10:25.977Z"
-            },
-            {
-              "node_type": "item",
-              "title": "✅ @sinco-lab/mcp-youtube-transcript",
-              "description": "Extracts and formats YouTube video transcripts with language selection, paragraph formatting, and metadata enrichment for content analysis and research workflows. (1 tools) (node)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "TypeScript MCP server for retrieving YouTube transcripts in Claude Desktop, Cursor, Cline, Codex, and other MCP clients",
-                "homepage": "https://www.npmjs.com/package/@sinco-lab/mcp-youtube-transcript",
-                "id": 953884242,
-                "language": "TypeScript",
-                "license": "MIT",
-                "last_commit": "2026-05-20T08:21:44Z",
-                "open_issues": 1,
-                "owner": "sinco-lab",
-                "repo": "mcp-youtube-transcript",
-                "stars": 39,
-                "topics": [
-                  "captions",
-                  "claude",
-                  "cline",
-                  "cursor",
-                  "mcp",
-                  "mcp-server",
-                  "transcript",
-                  "typescript",
-                  "youtube",
-                  "youtube-transcript"
-                ]
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
             },
@@ -14604,10 +14604,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T23:10:43Z",
-                "open_issues": 164,
+                "open_issues": 167,
                 "owner": "clerk",
                 "repo": "javascript",
-                "stars": 1785,
+                "stars": 1786,
                 "topics": [
                   "astro",
                   "auth",
@@ -15364,7 +15364,7 @@
                 "open_issues": 14,
                 "owner": "Joooook",
                 "repo": "12306-mcp",
-                "stars": 2477,
+                "stars": 2481,
                 "topics": [
                   "12306",
                   "mcp",
@@ -15930,10 +15930,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 32,
+                "open_issues": 31,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92313,
+                "stars": 92348,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -15951,10 +15951,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 32,
+                "open_issues": 31,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92313,
+                "stars": 92348,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -15972,10 +15972,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:34:05Z",
-                "open_issues": 32,
+                "open_issues": 31,
                 "owner": "modelcontextprotocol",
                 "repo": "servers",
-                "stars": 92313,
+                "stars": 92348,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -15993,10 +15993,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T18:57:41Z",
-                "open_issues": 316,
+                "open_issues": 313,
                 "owner": "awslabs",
                 "repo": "mcp",
-                "stars": 9963,
+                "stars": 9972,
                 "topics": [
                   "aws",
                   "mcp",
@@ -16056,7 +16056,7 @@
                 "open_issues": 220,
                 "owner": "makenotion",
                 "repo": "notion-mcp-server",
-                "stars": 4727,
+                "stars": 4729,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
@@ -16073,7 +16073,7 @@
                 "id": 685392779,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:07:45Z",
+                "last_commit": "2026-11-29T18:32:09Z",
                 "open_issues": 143,
                 "owner": "msgbyte",
                 "repo": "tianji",
@@ -16429,8 +16429,8 @@
                 "id": 981917918,
                 "language": "TypeScript",
                 "license": "ISC",
-                "last_commit": "2026-11-20T07:10:33Z",
-                "open_issues": 15,
+                "last_commit": "2026-11-29T18:07:50Z",
+                "open_issues": 10,
                 "owner": "baruchiro",
                 "repo": "paperless-mcp",
                 "stars": 154,
@@ -16561,6 +16561,33 @@
             },
             {
               "node_type": "item",
+              "title": "✅ replicate-flux-mcp",
+              "description": "Integrates with Replicate's Flux image generation model, enabling image creation capabilities within conversation interfaces through a simple API token setup and TypeScript implementation available as both an npm module and Docker container. (7 tools) (node)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "MCP for Replicate Flux Model - A powerful tool for generating customized images and SVG assets that match specific coding vibes and aesthetic styles. Streamline your visual asset creation process with AI-powered design generation tailored for developers.",
+                "homepage": "https://yaroslavboiko.com",
+                "id": 948134342,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-10-01T21:27:39Z",
+                "open_issues": 0,
+                "owner": "awkoy",
+                "repo": "replicate-flux-mcp",
+                "stars": 107,
+                "topics": [
+                  "ai-image-generation",
+                  "image-mcp",
+                  "replicate-mcp",
+                  "svg-generator",
+                  "svg-mcp"
+                ]
+              },
+              "first_seen": "2026-08-28T21:10:25.977Z"
+            },
+            {
+              "node_type": "item",
               "title": "✅ think_mcp",
               "description": "Provides a lightweight 'think' tool for structured reasoning, enabling LLMs to pause, log thoughts, and improve multi-step problem solving without obtaining new information. (1 tools) (python)",
               "children": [],
@@ -16577,33 +16604,6 @@
                 "repo": "think-mcp",
                 "stars": 107,
                 "topics": []
-              },
-              "first_seen": "2026-08-28T21:10:25.977Z"
-            },
-            {
-              "node_type": "item",
-              "title": "✅ replicate-flux-mcp",
-              "description": "Integrates with Replicate's Flux image generation model, enabling image creation capabilities within conversation interfaces through a simple API token setup and TypeScript implementation available as both an npm module and Docker container. (7 tools) (node)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "MCP for Replicate Flux Model - A powerful tool for generating customized images and SVG assets that match specific coding vibes and aesthetic styles. Streamline your visual asset creation process with AI-powered design generation tailored for developers.",
-                "homepage": "https://yaroslavboiko.com",
-                "id": 948134342,
-                "language": "TypeScript",
-                "license": "MIT",
-                "last_commit": "2026-10-01T21:27:39Z",
-                "open_issues": 0,
-                "owner": "awkoy",
-                "repo": "replicate-flux-mcp",
-                "stars": 106,
-                "topics": [
-                  "ai-image-generation",
-                  "image-mcp",
-                  "replicate-mcp",
-                  "svg-generator",
-                  "svg-mcp"
-                ]
               },
               "first_seen": "2026-08-28T21:10:25.977Z"
             },
@@ -19078,7 +19078,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:12:00.459Z",
+    "last_updated": "2026-11-29T18:39:43.827Z",
     "original_repository_info": {
       "archived": false,
       "description": "MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...",
@@ -19087,10 +19087,10 @@
       "language": "TypeScript",
       "license": "MIT",
       "last_commit": "2026-11-27T08:58:59Z",
-      "open_issues": 56,
+      "open_issues": 69,
       "owner": "toolsdk-ai",
       "repo": "toolsdk-mcp-registry",
-      "stars": 369,
+      "stars": 378,
       "topics": [
         "ai",
         "ai-agent",
